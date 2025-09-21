@@ -1,34 +1,5 @@
 # -hazard-hop-privacy
 Privacy policy for Hazard Hop mobile game
-I'll walk you through setting up GitHub Pages step-by-step! This will give you a free, permanent URL for your privacy policy.
-
-## 🚀 **STEP-BY-STEP GITHUB PAGES SETUP**
-
-### **STEP 1: CREATE GITHUB ACCOUNT (IF NEEDED)**
-
-If you don't have a GitHub account:
-1. **Go to:** https://github.com/
-2. **Click "Sign up"**
-3. **Choose username** (this will be in your URL)
-4. **Verify email** and complete setup
-
-### **STEP 2: CREATE NEW REPOSITORY**
-
-1. **Go to:** https://github.com/new
-2. **Fill out the form:**
-   ```
-   Repository name: hazard-hop-privacy
-   Description: Privacy policy for Hazard Hop mobile game
-   ✅ Public (must be public for GitHub Pages)
-   ✅ Add a README file
-   ```
-3. **Click "Create repository"**
-
-### **STEP 3: UPLOAD PRIVACY POLICY FILE**
-
-1. **In your new repository, click "Add file" → "Upload files"**
-2. **Drag and drop** or **choose the file:** `/app/HazardHop/assets/privacy-policy.html`
-3. **Or copy the content** and create a new file named `privacy-policy.html`
 Action: file_editor view /app/HazardHop/assets/privacy-policy.html --view-range-start 1 --view-range-end 50
 Observation: /app/HazardHop/assets/privacy-policy.html:
 1|<!DOCTYPE html>
